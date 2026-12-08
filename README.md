@@ -5,6 +5,7 @@ I developed a proposed data strategy for Planet Fitness focused on customer rete
 The 4 key areas of focus:
 
 •	Business Problem Identification:
+
 -Examines membership churn, particularly among first-year members, and its potential impact on revenue and business growth.
 
 •	Analytics Approach:
