@@ -5,13 +5,16 @@ I developed a proposed data strategy for Planet Fitness focused on customer rete
 The 4 key areas of focus:
 
 •	Business Problem Identification:
-Examines membership churn, particularly among first-year members, and its potential impact on revenue and business growth.
+
+-Examines membership churn, particularly among first-year members, and its potential impact on revenue and business growth.
 
 •	Analytics Approach:
-Explores how descriptive, predictive, and prescriptive analytics could be used to understand churn patterns and identify potential retention strategies.
+
+-Explores how descriptive, predictive, and prescriptive analytics could be used to understand churn patterns and identify potential retention strategies.
 
 •	Data Requirements:
-Identifies potential data sources, including membership records, billing information, gym check-ins, mobile app usage, and customer feedback.
+
+-Identifies potential data sources, including membership records, billing information, gym check-ins, mobile app usage, and customer feedback.
 
 Implementation and Deployment:
 
