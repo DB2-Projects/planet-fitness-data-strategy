@@ -6,7 +6,7 @@ The 4 key areas of focus:
 
 •	Business Problem Identification:
 
-- Examines membership churn, particularly among first-year members, and its potential impact on revenue and business growth.
+-Examines membership churn, particularly among first-year members, and its potential impact on revenue and business growth.
 
 •	Analytics Approach:
 
@@ -18,7 +18,7 @@ The 4 key areas of focus:
 
 Implementation and Deployment:
 
--	Examines how analytical findings could be communicated and applied through dashboards, stakeholder engagement, employee training, and ongoing model monitoring.
+-Examines how analytical findings could be communicated and applied through dashboards, stakeholder engagement, employee training, and ongoing model monitoring.
 
 Tools and Methods Discussed:
 
